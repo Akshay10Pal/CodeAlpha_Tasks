@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Customer_Name,City,Product,Category,Quantity,Price,Discount(%),Total_Sales,Profit,Payment_Method
+ORD1000,01-01-2024,Neha,Mumbai,Power Bank,Electronics,5,17054,15,72479.5,20265.39,Credit Card
+ORD1001,02-01-2024,Pooja,Mumbai,Headphones,Electronics,2,22033,5,41862.7,10060.6,Debit Card
+ORD1002,03-01-2024,Simran,Delhi,Router,Electronics,3,29849,5,85069.65,9307.67,Cash on Delivery
+ORD1003,04-01-2024,Pooja,Delhi,Headphones,Electronics,2,79943,10,143897.4,41533.94,Cash on Delivery
+ORD1004,05-01-2024,Pooja,Hyderabad,Laptop,Electronics,3,56555,20,135732,23016.75,Cash on Delivery
+ORD1005,06-01-2024,Riya,Kolkata,Power Bank,Electronics,5,27336,0,136680,19152.53,Cash on Delivery
+ORD1006,07-01-2024,Arjun,Hyderabad,Laptop,Electronics,4,30034,5,114129.2,18872.98,Debit Card
+ORD1007,08-01-2024,Rohit,Delhi,Keyboard,Electronics,4,59684,5,226799.2,65823.33,Debit Card
+ORD1008,09-01-2024,Simran,Chennai,Watch,Fashion,5,55703,0,278515,35997.39,Credit Card
+ORD1009,10-01-2024,Karan,Hyderabad,Power Bank,Electronics,4,8839,0,35356,7294.79,Debit Card
+ORD1010,11-01-2024,Vikas,Kolkata,Smartphone,Electronics,5,46412,10,208854,52908.27,Credit Card
+ORD1011,12-01-2024,Arjun,Chennai,Watch,Fashion,2,3377,20,5403.2,722.75,Cash on Delivery
+ORD1012,13-01-2024,Manish,Delhi,Smartphone,Electronics,4,50128,15,170435.2,45711.93,UPI
+ORD1013,14-01-2024,Rohit,Hyderabad,Keyboard,Electronics,2,1223,15,2079.1,542.14,Credit Card
+ORD1014,15-01-2024,Amit,Mumbai,Laptop,Electronics,2,55194,15,93829.8,15967.58,UPI
+ORD1015,16-01-2024,Vikas,Mumbai,T-Shirt,Fashion,1,72371,10,65133.9,13724.09,Cash on Delivery
+ORD1016,17-01-2024,Arjun,Hyderabad,Router,Electronics,3,30732,10,82976.4,9693.94,UPI
+ORD1017,18-01-2024,Arjun,Bangalore,T-Shirt,Fashion,4,31134,0,124536,14764.89,Debit Card
+ORD1018,19-01-2024,Manish,Hyderabad,Laptop,Electronics,2,20495,0,40990,6229.76,Cash on Delivery
+ORD1019,20-01-2024,Arjun,Chennai,Keyboard,Electronics,2,69115,0,138230,39617.04,UPI
+ORD1020,21-01-2024,Pooja,Kolkata,Bag,Accessories,4,63900,0,255600,32508.47,Debit Card
+ORD1021,22-01-2024,Riya,Hyderabad,T-Shirt,Fashion,4,26249,10,94496.4,13100.6,UPI
+ORD1022,23-01-2024,Amit,Delhi,Watch,Fashion,5,12599,15,53545.75,12891.16,Credit Card
+ORD1023,24-01-2024,Simran,Chennai,Power Bank,Electronics,5,44274,20,177096,19848.47,Credit Card
+ORD1024,25-01-2024,Karan,Delhi,Router,Electronics,3,58975,15,150386.25,26590.64,UPI
+ORD1025,26-01-2024,Neha,Kolkata,Headphones,Electronics,3,13322,5,37967.7,10961.06,UPI
+ORD1026,27-01-2024,Riya,Delhi,Laptop,Electronics,3,54212,15,138240.6,23218.54,Credit Card
+ORD1027,28-01-2024,Pooja,Kolkata,Watch,Fashion,3,60094,15,153239.7,34405.58,UPI
+ORD1028,29-01-2024,Neha,Bangalore,Headphones,Electronics,1,39828,20,31862.4,4880.19,Credit Card
+ORD1029,30-01-2024,Simran,Hyderabad,Keyboard,Electronics,5,51670,20,206680,36539.37,UPI
+ORD1030,31-01-2024,Neha,Mumbai,Headphones,Electronics,3,11683,5,33296.55,6290.4,Debit Card
+ORD1031,01-02-2024,Pooja,Mumbai,Headphones,Electronics,5,14521,20,58084,11156.93,Credit Card
+ORD1032,02-02-2024,Rohit,Delhi,Bag,Accessories,1,66064,20,52851.2,12124.69,Credit Card
+ORD1033,03-02-2024,Neha,Mumbai,Smartphone,Electronics,5,76476,5,363261,36716.98,Credit Card
+ORD1034,04-02-2024,Simran,Hyderabad,T-Shirt,Fashion,1,72932,0,72932,18813.29,Debit Card
+ORD1035,05-02-2024,Vikas,Mumbai,T-Shirt,Fashion,2,38930,15,66181,18274.5,Cash on Delivery
+ORD1036,06-02-2024,Karan,Bangalore,Power Bank,Electronics,4,61667,0,246668,42571.39,Cash on Delivery
+ORD1037,07-02-2024,Simran,Chennai,Router,Electronics,5,62697,5,297810.75,36547.28,Debit Card
+ORD1038,08-02-2024,Riya,Mumbai,T-Shirt,Fashion,3,75091,5,214009.35,24477.35,Cash on Delivery
+ORD1039,09-02-2024,Simran,Hyderabad,Headphones,Electronics,1,40071,0,40071,6260.5,Credit Card
+ORD1040,10-02-2024,Pooja,Chennai,Headphones,Electronics,4,16882,10,60775.2,15246.42,Debit Card
+ORD1041,11-02-2024,Karan,Chennai,Smartphone,Electronics,3,36915,5,105207.75,20295.86,UPI
+ORD1042,12-02-2024,Riya,Mumbai,Keyboard,Electronics,1,19577,0,19577,4180.87,Cash on Delivery
+ORD1043,13-02-2024,Vikas,Mumbai,Headphones,Electronics,3,35090,0,105270,20410.79,Credit Card
+ORD1044,14-02-2024,Rohit,Kolkata,T-Shirt,Fashion,3,74374,5,211965.9,38878.56,Debit Card
+ORD1045,15-02-2024,Simran,Delhi,Power Bank,Electronics,4,24719,0,98876,17863.18,Debit Card
+ORD1046,16-02-2024,Simran,Hyderabad,Smartphone,Electronics,2,32464,15,55188.8,10004.69,UPI
+ORD1047,17-02-2024,Riya,Mumbai,Watch,Fashion,5,61001,20,244004,27983,Debit Card
+ORD1048,18-02-2024,Arjun,Kolkata,Laptop,Electronics,5,78716,5,373901,46046.06,Credit Card
+ORD1049,19-02-2024,Neha,Kolkata,Watch,Fashion,1,74036,15,62930.6,10132.83,Cash on Delivery
+ORD1050,20-02-2024,Rohit,Mumbai,Router,Electronics,5,7503,0,37515,9531.46,Debit Card
+ORD1051,21-02-2024,Manish,Chennai,Router,Electronics,5,15533,5,73781.75,18306.98,Credit Card
+ORD1052,22-02-2024,Amit,Bangalore,Shoes,Fashion,2,31568,10,56822.4,8151.68,UPI
+ORD1053,23-02-2024,Rohit,Delhi,T-Shirt,Fashion,2,47120,5,89528,14495.23,Cash on Delivery
+ORD1054,24-02-2024,Vikas,Kolkata,T-Shirt,Fashion,1,49240,10,44316,4566.58,Cash on Delivery
+ORD1055,25-02-2024,Rohit,Hyderabad,Smartphone,Electronics,2,43793,15,74448.1,7731.71,UPI
+ORD1056,26-02-2024,Pooja,Chennai,Bag,Accessories,2,66170,0,132340,25305.6,Credit Card
+ORD1057,27-02-2024,Vikas,Bangalore,Headphones,Electronics,4,40236,20,128755.2,32544.37,Credit Card
+ORD1058,28-02-2024,Arjun,Kolkata,Smartphone,Electronics,4,49035,0,196140,28280.21,Debit Card
+ORD1059,29-02-2024,Simran,Chennai,Smartphone,Electronics,1,59829,5,56837.55,9811.09,Cash on Delivery
+ORD1060,01-03-2024,Manish,Kolkata,Smartphone,Electronics,2,79781,0,159562,28659.98,UPI
+ORD1061,02-03-2024,Pooja,Kolkata,Laptop,Electronics,3,28013,0,84039,22793.8,Debit Card
+ORD1062,03-03-2024,Neha,Hyderabad,Shoes,Fashion,1,77290,20,61832,10912.1,UPI
+ORD1063,04-03-2024,Karan,Chennai,Router,Electronics,2,58780,5,111682,22129.03,Cash on Delivery
+ORD1064,05-03-2024,Manish,Hyderabad,Bag,Accessories,1,70464,20,56371.2,10590.37,Cash on Delivery
+ORD1065,06-03-2024,Neha,Delhi,Smartphone,Electronics,3,56984,10,153856.8,38069.23,Cash on Delivery
+ORD1066,07-03-2024,Manish,Hyderabad,Shoes,Fashion,4,27636,5,105016.8,27217.02,Debit Card
+ORD1067,08-03-2024,Amit,Chennai,T-Shirt,Fashion,4,23190,0,92760,27203.47,UPI
+ORD1068,09-03-2024,Vikas,Hyderabad,T-Shirt,Fashion,2,77285,5,146841.5,29177.67,Credit Card
+ORD1069,10-03-2024,Karan,Delhi,Router,Electronics,4,45477,5,172812.6,37008.46,Debit Card
+ORD1070,11-03-2024,Manish,Chennai,Router,Electronics,3,30417,10,82125.9,10358.11,Credit Card
+ORD1071,12-03-2024,Karan,Delhi,Laptop,Electronics,2,61012,5,115922.8,20223.92,UPI
+ORD1072,13-03-2024,Simran,Chennai,Router,Electronics,4,32643,15,110986.2,15372.07,Debit Card
+ORD1073,14-03-2024,Simran,Mumbai,Bag,Accessories,2,44211,20,70737.6,11380.45,Credit Card
+ORD1074,15-03-2024,Rohit,Delhi,Watch,Fashion,3,38525,5,109796.25,12578.33,Credit Card
+ORD1075,16-03-2024,Rohit,Delhi,Laptop,Electronics,3,22784,0,68352,6924.5,Credit Card
+ORD1076,17-03-2024,Amit,Mumbai,Router,Electronics,4,79168,15,269171.2,57460.4,Debit Card
+ORD1077,18-03-2024,Vikas,Kolkata,Keyboard,Electronics,5,50931,5,241922.25,58701.86,Cash on Delivery
+ORD1078,19-03-2024,Rohit,Chennai,T-Shirt,Fashion,1,20002,5,19001.9,2370.36,UPI
+ORD1079,20-03-2024,Riya,Chennai,Smartphone,Electronics,1,48433,0,48433,9390.56,Debit Card
+ORD1080,21-03-2024,Simran,Bangalore,Headphones,Electronics,1,526,0,526,145.56,Debit Card
+ORD1081,22-03-2024,Pooja,Kolkata,Headphones,Electronics,3,36362,20,87268.8,12650.02,UPI
+ORD1082,23-03-2024,Rohit,Mumbai,Keyboard,Electronics,1,1334,5,1267.3,193.01,Cash on Delivery
+ORD1083,24-03-2024,Karan,Delhi,Router,Electronics,2,38424,5,73005.6,17024.6,Cash on Delivery
+ORD1084,25-03-2024,Riya,Hyderabad,Smartphone,Electronics,2,53107,15,90281.9,21262.89,Debit Card
+ORD1085,26-03-2024,Arjun,Chennai,Watch,Fashion,5,52695,10,237127.5,55298.21,Debit Card
+ORD1086,27-03-2024,Vikas,Hyderabad,T-Shirt,Fashion,5,58754,5,279081.5,42615.57,UPI
+ORD1087,28-03-2024,Pooja,Delhi,Headphones,Electronics,3,51935,10,140224.5,20763.23,UPI
+ORD1088,29-03-2024,Pooja,Mumbai,Keyboard,Electronics,1,79157,20,63325.6,10205.06,Debit Card
+ORD1089,30-03-2024,Arjun,Bangalore,T-Shirt,Fashion,3,37017,5,105498.45,20942.34,Credit Card
+ORD1090,31-03-2024,Rohit,Chennai,Keyboard,Electronics,5,8138,15,34586.5,3788.59,Cash on Delivery
+ORD1091,01-04-2024,Manish,Delhi,T-Shirt,Fashion,4,26987,20,86358.4,24100.43,Debit Card
+ORD1092,02-04-2024,Pooja,Kolkata,Shoes,Fashion,1,24875,20,19900,5874.43,Debit Card
+ORD1093,03-04-2024,Arjun,Mumbai,Shoes,Fashion,1,24433,10,21989.7,3248.78,UPI
+ORD1094,04-04-2024,Neha,Chennai,Router,Electronics,5,14516,5,68951,14528.2,UPI
+ORD1095,05-04-2024,Manish,Chennai,Smartphone,Electronics,2,42494,5,80738.6,13170.37,Debit Card
+ORD1096,06-04-2024,Pooja,Mumbai,Router,Electronics,2,20085,5,38161.5,7606.47,Credit Card
+ORD1097,07-04-2024,Karan,Hyderabad,Headphones,Electronics,5,77651,5,368842.25,41823.45,Cash on Delivery
+ORD1098,08-04-2024,Rohit,Kolkata,Headphones,Electronics,3,35809,15,91312.95,24060.54,Credit Card
+ORD1099,09-04-2024,Karan,Delhi,Watch,Fashion,3,35168,15,89678.4,21201.01,UPI
